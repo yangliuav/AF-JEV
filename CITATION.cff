@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below."
+title: "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills"
+authors:
+  - family-names: Liu
+    given-names: Yang
+  - family-names: Fan
+    given-names: Yifeng
+  - family-names: Wan
+    given-names: Li
+  - family-names: Huang
+    given-names: Yiteng
+  - family-names: Pinel
+    given-names: Florian
+  - family-names: Xu
+    given-names: Yong
+  - family-names: Guo
+    given-names: Jinxi
+  - family-names: Appini
+    given-names: Surya
+  - family-names: Bansal
+    given-names: Ankur
+  - family-names: Shi
+    given-names: Yangyang
+  - family-names: Adya
+    given-names: Saurabh
+  - family-names: Sun
+    given-names: Ming
+  - family-names: Metze
+    given-names: Florian
+  - family-names: Aly
+    given-names: Ahmed
+year: 2026
+url: "https://arxiv.org/abs/2612.38166"
+identifiers:
+  - type: other
+    value: "arXiv:2612.38166"
+preferred-citation:
+  type: article
+  title: "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills"
+  authors:
+    - family-names: Liu
+      given-names: Yang
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.38166"
+  url: "https://arxiv.org/abs/2612.38166"
