@@ -17,6 +17,8 @@ The catch: when new skills are added with adapters and no replay, the model stop
 
 AF-JEV covers **53 tasks** and matches or outperforms prior audio JEV systems on all directly comparable benchmark configurations.
 
+A label control (A7) — the same contrast audio with one gold answer for all versions of a sentence — is not distinguished from matched replay (A7 − A0 −1.1 points) and falls below AF-JEV (A1 − A7 **+6.2 points**, 3 of 3 seeds): the improvement comes from labels that follow the emphasis, not from hearing several versions. PCR also replicates on Qwen2-Audio, and on Qwen3-Omni (which starts near ceiling) a follow-up with another option pool meets the rule.
+
 ## Citation
 
 ```bibtex
